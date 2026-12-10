@@ -1,0 +1,13 @@
+[repository]
+name = "hyprfm"
+authors = ["hyprfm"]
+
+[hyprfm]
+description = "Dropdown, cwd-aware integration for the hyprfm file explorer"
+authors = ["hyprfm"]
+output = "plugin/hyprfm.so"
+build = [
+    "make -C plugin all",
+    "cargo build --release",
+    "install -Dm755 target/release/hyprfm ${HOME}/.local/bin/hyprfm",
+]

@@ -1,0 +1,17 @@
+[Desktop Entry]
+Type=Application
+Name=hyprfm
+GenericName=File Manager
+Comment=Themeable file explorer on top of a live bash session
+Exec=hyprfm %f
+Icon=hyprfm
+Terminal=false
+Categories=System;FileTools;FileManager;Utility;
+MimeType=inode/directory;
+StartupWMClass=hyprfm
+Keywords=files;explorer;folder;bash;
+Actions=dropdown;
+
+[Desktop Action dropdown]
+Name=Dropdown (Hyprland plugin)
+Exec=hyprctl dispatch "hl.plugin.hyprfm.toggle()"

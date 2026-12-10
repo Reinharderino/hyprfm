@@ -1,0 +1,21 @@
+# hyprfm theme: rose-pine  —  use with:  theme_file = "~/.config/hyprfm/themes/rose-pine.toml"
+[theme]
+background = "#191724e6"
+surface = "#1f1d2ef0"
+text = "#e0def4"
+muted = "#6e6a86"
+accent = "#ebbcba"
+selection = "#403d52"
+border = "#26233a"
+dir = "#9ccfd8"
+exec = "#31748f"
+link = "#c4a7e7"
+error = "#eb6f92"
+success = "#31748f"
+rounding = 14.0
+font_size = 14.0
+mono_size = 13.0
+row_height = 28.0
+ansi = ["#26233a","#eb6f92","#31748f","#f6c177","#9ccfd8","#c4a7e7","#ebbcba","#e0def4","#6e6a86","#eb6f92","#31748f","#f6c177","#9ccfd8","#c4a7e7","#ebbcba","#e0def4"]
+# font_path = "/usr/share/fonts/TTF/InterVariable.ttf"
+# mono_font_path = "/usr/share/fonts/TTF/JetBrainsMonoNerdFont-Regular.ttf"

@@ -1,0 +1,10 @@
+# Compilación
+/target
+plugin/hyprfm.so
+plugin/test_procutil
+
+# No son parte del código
+/backups/
+/hyprfm.tar.gz
+/test-live.log
+/shot-*.png

@@ -1,0 +1,21 @@
+# hyprfm theme: catppuccin-mocha  —  use with:  theme_file = "~/.config/hyprfm/themes/catppuccin-mocha.toml"
+[theme]
+background = "#1e1e2ee6"
+surface = "#181825f0"
+text = "#cdd6f4"
+muted = "#7f849c"
+accent = "#cba6f7"
+selection = "#45475a"
+border = "#313244"
+dir = "#89b4fa"
+exec = "#a6e3a1"
+link = "#94e2d5"
+error = "#f38ba8"
+success = "#a6e3a1"
+rounding = 10.0
+font_size = 14.0
+mono_size = 13.0
+row_height = 28.0
+ansi = ["#45475a","#f38ba8","#a6e3a1","#f9e2af","#89b4fa","#f5c2e7","#94e2d5","#bac2de","#585b70","#f38ba8","#a6e3a1","#f9e2af","#89b4fa","#f5c2e7","#94e2d5","#a6adc8"]
+# font_path = "/usr/share/fonts/TTF/InterVariable.ttf"
+# mono_font_path = "/usr/share/fonts/TTF/JetBrainsMonoNerdFont-Regular.ttf"

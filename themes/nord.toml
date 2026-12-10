@@ -1,0 +1,21 @@
+# hyprfm theme: nord  —  use with:  theme_file = "~/.config/hyprfm/themes/nord.toml"
+[theme]
+background = "#2e3440e6"
+surface = "#3b4252f0"
+text = "#eceff4"
+muted = "#7b88a1"
+accent = "#88c0d0"
+selection = "#4c566a"
+border = "#434c5e"
+dir = "#81a1c1"
+exec = "#a3be8c"
+link = "#8fbcbb"
+error = "#bf616a"
+success = "#a3be8c"
+rounding = 6.0
+font_size = 14.0
+mono_size = 13.0
+row_height = 28.0
+ansi = ["#3b4252","#bf616a","#a3be8c","#ebcb8b","#81a1c1","#b48ead","#88c0d0","#e5e9f0","#4c566a","#bf616a","#a3be8c","#ebcb8b","#81a1c1","#b48ead","#8fbcbb","#eceff4"]
+# font_path = "/usr/share/fonts/TTF/InterVariable.ttf"
+# mono_font_path = "/usr/share/fonts/TTF/JetBrainsMonoNerdFont-Regular.ttf"
